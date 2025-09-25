@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h2 class="mb-4 text-center">Create New Blog</h2>
+  <div class="card shadow p-4">
+    <form action="/blogs/create" method="POST">
+      <div class="mb-3">
+        <label class="form-label">Blog Title</label>
+        <input type="text" name="title" class="form-control" placeholder="Enter blog title" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Description</label>
+        <textarea name="description" class="form-control" rows="4" placeholder="Enter blog description" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-success w-100">Save Blog</button>
+    </form>
+  </div>
+</div>

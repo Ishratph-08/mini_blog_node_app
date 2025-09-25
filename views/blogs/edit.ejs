@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h2 class="mb-4 text-center">Edit Blog</h2>
+  <div class="card shadow p-4">
+    <form action="/blogs/edit/<%= blog._id %>" method="POST">
+      <div class="mb-3">
+        <label class="form-label">Blog Title</label>
+        <input type="text" name="title" class="form-control" value="<%= blog.title %>" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Description</label>
+        <textarea name="description" class="form-control" rows="4" required><%= blog.description %></textarea>
+      </div>
+      <button type="submit" class="btn btn-warning w-100">Update Blog</button>
+    </form>
+  </div>
+</div>

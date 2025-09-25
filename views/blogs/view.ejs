@@ -1,0 +1,11 @@
+<div class="container mt-4">
+  <h2 class="mb-4 text-center">View Blog</h2>
+  <div class="card shadow p-4">
+    <h4><%= blog.title %></h4>
+    <p><%= blog.description %></p>
+    <div class="mt-3">
+      <a href="/blogs" class="btn btn-secondary">Back to Blogs</a>
+      <a href="/blogs/edit/<%= blog._id %>" class="btn btn-warning">Edit</a>
+    </div>
+  </div>
+</div>
